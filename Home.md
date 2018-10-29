@@ -2,3 +2,4 @@
 - André Heinrich: Snake Game
 - Michael Eggers: Raytracer
 - Sven Schatter: Atlassian Marketplace App Statistics
+- Mark Tripolt: Hidato Generator ([Repo](https://github.com/ob-fun-ws18/studienarbeit-bugproducer))
