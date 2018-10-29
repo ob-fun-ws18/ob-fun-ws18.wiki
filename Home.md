@@ -8,3 +8,4 @@
 - Brammer Chris, Gabler Wolfgang: P2PChat ([Repo](https://github.com/ob-fun-ws18/studienarbeit-p2pchat))
 - Marita Segl, Felix Maurer: IRC-Server
 - Sebastian Heunke, Oliver Hauser: Stadt Land Fluss Spiel ([Repo](https://github.com/ob-fun-ws18/studienarbeit-stadtlandfluss))
+- Maximilian Schmitz, Beniamin Bratulescu: DynKell (DynDNS in Haskell) ([Repo](https://github.com/ob-fun-ws18/studienarbeit-maxuniverse))
