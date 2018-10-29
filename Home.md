@@ -1,7 +1,7 @@
 # Themen für Studienarbeiten
 - André Heinrich: Snake Game
 - Michael Eggers: Raytracer
-- Sven Schatter: Atlassian Marketplace App Statistics
+- Sven Schatter: [Atlassian Marketplace App Statistics](https://github.com/ob-fun-ws18/studienarbeit-amash)
 - Mark Tripolt: Hidato Generator ([Repo](https://github.com/ob-fun-ws18/studienarbeit-bugproducer))
 - Julian Keppeler, Aykut Yilmaz: Minesweeper 
 - Simon Parussel: Notizblock
