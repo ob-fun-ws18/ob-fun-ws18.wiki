@@ -5,3 +5,4 @@
 - Mark Tripolt: Hidato Generator ([Repo](https://github.com/ob-fun-ws18/studienarbeit-bugproducer))
 - Julian Keppeler, Aykut Yilmaz: Minesweeper 
 - Simon Parussel: Notizblock
+- Brammer Chris, Gabler Wolfgang: P2PChat ([Repo](https://github.com/ob-fun-ws18/studienarbeit-p2pchat))
