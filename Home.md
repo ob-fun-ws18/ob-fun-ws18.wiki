@@ -6,7 +6,7 @@
 - Julian Keppeler, Aykut Yilmaz: Minesweeper 
 - Simon Parussel: Notizblock
 - Brammer Chris, Gabler Wolfgang: P2PChat ([Repo](https://github.com/ob-fun-ws18/studienarbeit-p2pchat))
-- Marita Segl, Felix Maurer: IRC-Server ([Repo](https://github.com/ob-fun-ws18/studienarbeit-mafe))
+- Marita Segl, Felix Maurer: IRC-Server ([Repo](https://github.com/ob-fun-ws18/studienarbeit-mafe); [Docs](https://ob-fun-ws18.github.io/studienarbeit-mafe/index.html))
 - Sebastian Heunke, Oliver Hauser: Stadt Land Fluss Spiel ([Repo](https://github.com/ob-fun-ws18/studienarbeit-stadtlandfluss); [GitHub-Page](https://ob-fun-ws18.github.io/studienarbeit-stadtlandfluss/))
 - Maximilian Schmitz, Beniamin Bratulescu: DynKell (DynDNS in Haskell) ([Repo](https://github.com/ob-fun-ws18/studienarbeit-maxuniverse))
 - Sinning Fabian, Schmidt Dominik: [Schiffe versenken](https://github.com/ob-fun-ws18/studienarbeit-roteroktober)
