@@ -4,7 +4,7 @@
 - Michael Eggers: Raytracer
 - Sven Schatter: [Atlassian Marketplace App Statistics](https://github.com/ob-fun-ws18/studienarbeit-amash)
 - Mark Tripolt: Hidato Generator ([Repo](https://github.com/ob-fun-ws18/studienarbeit-bugproducer))
-- Julian Keppeler, Aykut Yilmaz: Minesweeper 
+- Julian Keppeler, Aykut Yilmaz: Minesweeper ([Repo](https://github.com/ob-fun-ws18/studienarbeit-minesweeper); [Docs](https://ob-fun-ws18.github.io/studienarbeit-minesweeper/index.html?fbclid=IwAR3akLfq4Rahvh7Np1sXJhQ1syDjUBWEF2LhqkGpKyOD2f8PyEwLOAAKHj4))
 - Simon Parussel: Notizblock
 - Brammer Chris, Gabler Wolfgang: P2PChat ([Repo](https://github.com/ob-fun-ws18/studienarbeit-p2pchat))
 - Marita Segl, Felix Maurer: IRC-Server ([Repo](https://github.com/ob-fun-ws18/studienarbeit-mafe); [Docs](https://ob-fun-ws18.github.io/studienarbeit-mafe/index.html))
