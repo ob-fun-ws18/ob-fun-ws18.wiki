@@ -2,7 +2,7 @@
 - Andreas Bergmaier: Programmiersprache [MicroFactor](https://github.com/ob-fun-ws18/microFactor#readme) ([Docs](https://ob-fun-ws18.github.io/microFactor/index.html))
 - André Heinrich: Snake Game
 - Michael Eggers: Raytracer
-- Sven Schatter: [Atlassian Marketplace App Statistics](https://github.com/ob-fun-ws18/studienarbeit-amash). [Docs](https://ob-fun-ws18.github.io/studienarbeit-amash/)
+- Sven Schatter: [Atlassian Marketplace App Statistics](https://github.com/ob-fun-ws18/studienarbeit-amash) ([Docs](https://ob-fun-ws18.github.io/studienarbeit-amash/))
 - Mark Tripolt: Hidato Generator ([Repo](https://github.com/ob-fun-ws18/studienarbeit-bugproducer))
 - Julian Keppeler, Aykut Yilmaz: Minesweeper ([Repo](https://github.com/ob-fun-ws18/studienarbeit-minesweeper); [Docs](https://ob-fun-ws18.github.io/studienarbeit-minesweeper/index.html?fbclid=IwAR3akLfq4Rahvh7Np1sXJhQ1syDjUBWEF2LhqkGpKyOD2f8PyEwLOAAKHj4))
 - Simon Parussel: Notizblock
